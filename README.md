@@ -9,7 +9,8 @@ A production-ready Progressive Web App for managing Corrosion Under Insulation (
 - **Styling**: Tailwind CSS
 - **Backend**: Firebase (Firestore + Auth + Storage)
 - **Charts**: Recharts
-- **PWA**: Service Worker with offline support
+- **PWA**: Service Worker with offline support 
+
 
 ## Getting Started
 
